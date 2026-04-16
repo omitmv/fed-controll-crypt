@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { useAuthContext } from '../../contexts/AuthContext';
+import { useAuthContext } from '../../contexts/useAuthContext';
 import { ROUTES } from '../../../config/routes';
 import { APP_NAME } from '../../../config/constants';
 import Button from '../Button/Button';

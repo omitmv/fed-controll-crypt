@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useAuthContext } from '../../../shared/contexts/AuthContext';
+import { useAuthContext } from '../../../shared/contexts/useAuthContext';
 import { ROUTES } from '../../../config/routes';
 import { LoginFormData } from '../types/auth.types';
 

@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Typography, Card, Button } from '../../../shared/components';
 import AppLayout from '../../../shared/components/Layout/AppLayout';
-import { useAuthContext } from '../../../shared/contexts/AuthContext';
+import { useAuthContext } from '../../../shared/contexts/useAuthContext';
 import { ROUTES } from '../../../config/routes';
 import styles from './HomePage.module.css';
 

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Navigate, Outlet } from 'react-router-dom';
-import { useAuthContext } from '../shared/contexts/AuthContext';
+import { useAuthContext } from '../shared/contexts/useAuthContext';
 import { ROUTES } from '../config/routes';
 
 const PublicRoute = () => {
