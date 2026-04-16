@@ -1,0 +1,78 @@
+export const theme = {
+  colors: {
+    primary: '#FF6B00',
+    primaryDark: '#E55A00',
+    primaryLight: '#FF8C33',
+    secondary: '#1A1A1A',
+    background: '#0D0D0D',
+    surface: '#1A1A1A',
+    surfaceElevated: '#242424',
+    border: '#2E2E2E',
+    text: {
+      primary: '#FFFFFF',
+      secondary: '#B3B3B3',
+      muted: '#666666',
+      inverse: '#0D0D0D',
+    },
+    success: '#4CAF50',
+    error: '#F44336',
+    warning: '#FF9800',
+    info: '#2196F3',
+  },
+  fonts: {
+    family: "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    weights: {
+      regular: 400,
+      medium: 500,
+      semibold: 600,
+      bold: 700,
+    },
+    sizes: {
+      xs: '0.75rem',
+      sm: '0.875rem',
+      base: '1rem',
+      lg: '1.125rem',
+      xl: '1.25rem',
+      '2xl': '1.5rem',
+      '3xl': '1.875rem',
+      '4xl': '2.25rem',
+    },
+  },
+  spacing: {
+    xs: '0.25rem',
+    sm: '0.5rem',
+    md: '1rem',
+    lg: '1.5rem',
+    xl: '2rem',
+    '2xl': '3rem',
+    '3xl': '4rem',
+  },
+  borderRadius: {
+    sm: '4px',
+    md: '8px',
+    lg: '12px',
+    xl: '16px',
+    full: '9999px',
+  },
+  shadows: {
+    sm: '0 1px 3px rgba(0,0,0,0.3)',
+    md: '0 4px 6px rgba(0,0,0,0.4)',
+    lg: '0 10px 15px rgba(0,0,0,0.5)',
+    orange: '0 4px 15px rgba(255,107,0,0.3)',
+  },
+  transitions: {
+    fast: '150ms ease',
+    normal: '250ms ease',
+    slow: '350ms ease',
+  },
+  breakpoints: {
+    xs: '320px',
+    sm: '576px',
+    md: '768px',
+    lg: '992px',
+    xl: '1200px',
+    '2xl': '1400px',
+  },
+};
+
+export type Theme = typeof theme;
